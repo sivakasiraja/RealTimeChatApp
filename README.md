@@ -21,27 +21,32 @@ Users can join the chat using a username, send and receive messages instantly, v
 
 ---
 
-# 📷 Screenshots
+## 📷 Screenshots
 
-## Front Page
+### Front Page
+<p align="center">
+  <img src="Screenshots/FrontPage.jpeg" width="250">
+</p>
 
-![FrontPage](Screenshots/FrontPage.jpeg)
+### Login Screen
+<p align="center">
+  <img src="Screenshots/Login%20Page.jpeg" width="250">
+</p>
 
-## Login Screen
+### Chat Screen (User 1)
+<p align="center">
+  <img src="Screenshots/Chat%20of%20chatuser.jpeg" width="250">
+</p>
 
-![Login Screen](Screenshots/Login%20Page.jpeg)
+### Chat Screen (User 2)
+<p align="center">
+  <img src="Screenshots/Chat%20of%20siva%20kasi%20raja.jpeg" width="250">
+</p>
 
-## Chat Screen (User 1)
-
-![User1 Chat](Screenshots/Chat%20of%20chatuser.jpeg)
-
-## Chat Screen (User 2)
-
-![User2 Chat](Screenshots/Chat%20of%20siva%20kasi%20raja.jpeg)
-
-## MongoDB Database
-
-![Database](Screenshots/Data%20stored%20in%20database.png)
+### MongoDB Database
+<p align="center">
+  <img src="Screenshots/Data%20stored%20in%20database.png" width="700">
+</p>
 
 ---
 
